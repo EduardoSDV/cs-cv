@@ -11008,4 +11008,26 @@ section.resume-section .resume-section-content {
   }
 }
 
+/* Let short sections use only the height they need */
+@media (min-width: 768px) {
+  section.resume-section:not(#about) {
+    min-height: 0;
+  }
+}
 
+/* Readable text on the resume button */
+#about .btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-color: #fff;
+}
+
+/* Keep the email address inside narrow screens */
+#about .subheading a {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 575.98px) {
+  #about .subheading {
+    font-size: 1rem;
+  }
+}
