@@ -119,7 +119,7 @@
 
     <p><strong>Programming languages:</strong> Python, Java, C, JavaScript, HTML, CSS</p>
     <p><strong>Frameworks and libraries:</strong> Django, Flask, SQLAlchemy, Three.js, Bootstrap</p>
-    <p><strong>Databases and tools:</strong> SQLite, Git, GitHub, GitHub Pages, PyCharm</p>
+    <p><strong>Databases and tools:</strong> Linux, SQLite, Git, GitHub, GitHub Pages, PyCharm, pytest, llama.cpp, Ollama</p>
     <p class="mb-0"><strong>Concepts:</strong> Object-oriented programming, data structures, algorithms, full-stack web development</p>
   </div>
 </section>
@@ -130,6 +130,36 @@
 <section class="resume-section" id="projects">
   <div class="resume-section-content">
     <h2 class="mb-5">Projects</h2>
+
+    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+      <div class="flex-grow-1">
+        <h3 class="mb-1">Lottery Scheduler for xv6</h3>
+        <div class="subheading mb-2">C, RISC-V, QEMU</div>
+        <ul class="mb-2">
+          <li>Replaced the round-robin scheduler of a small teaching operating system with a lottery scheduler, as my part of a team course project</li>
+          <li>Added a system call that sets a process's lottery tickets, which its child processes inherit</li>
+          <li>Wrote a test program: processes with 30, 20 and 10 tickets got CPU time in the ratio 2.9 : 1.8 : 1.0, where 3 : 2 : 1 was expected</li>
+        </ul>
+      </div>
+      <div class="flex-shrink-0 ms-md-4">
+        <span class="text-primary">2026</span>
+      </div>
+    </div>
+
+    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+      <div class="flex-grow-1">
+        <h3 class="mb-1">AI Models on a 4 GB Laptop GPU</h3>
+        <div class="subheading mb-2">Python, llama.cpp, Ollama, Linux (WSL2), Claude Code</div>
+        <ul class="mb-2">
+          <li>Measured three language models across 50 llama.cpp runs on Windows and 9 on Linux, logging GPU temperature and power</li>
+          <li>Found that loading the whole model onto the GPU made two 4B models 25% and 38% faster than Ollama's default</li>
+          <li>Showed that a 35B model slows from about 21 to 12 tokens per second in long runs, starting when the GPU reports it is too hot</li>
+        </ul>
+      </div>
+      <div class="flex-shrink-0 ms-md-4">
+        <span class="text-primary">2026</span>
+      </div>
+    </div>
 
     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
       <div class="flex-grow-1">
