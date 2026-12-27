@@ -149,13 +149,29 @@
     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
       <div class="flex-grow-1">
         <h3 class="mb-1">AI Models on a 4 GB Laptop GPU</h3>
-        <div class="subheading mb-2">Python, llama.cpp, Ollama, Linux (WSL2), Claude Code</div>
+        <div class="subheading mb-2">Python, llama.cpp, Ollama, Linux (WSL2)</div>
         <ul class="mb-2">
           <li>Measured three language models across 50 llama.cpp runs on Windows and 9 on Linux, logging GPU temperature and power</li>
           <li>Found that loading the whole model onto the GPU made two 4B models 25% and 38% faster than Ollama's default</li>
           <li>Showed that a 35B model slows from about 21 to 12 tokens per second in long runs, starting when the GPU reports it is too hot</li>
         </ul>
         <a href="https://github.com/EduardoSDV/laptop-llm-benchmarks" aria-label="View the code: AI Models on a 4 GB Laptop GPU">View the code</a>
+      </div>
+      <div class="flex-shrink-0 ms-md-4">
+        <span class="text-primary">2026</span>
+      </div>
+    </div>
+
+    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+      <div class="flex-grow-1">
+        <h3 class="mb-1">Club Calendar for Canvas</h3>
+        <div class="subheading mb-2">JavaScript, Chrome Extensions</div>
+        <ul class="mb-2">
+          <li>Chrome extension that shows club events on the Canvas dashboard and adds them to Google Calendar, Apple Calendar or Outlook</li>
+          <li>Reads standard calendar files, including repeating, moved and cancelled meetings across daylight saving changes</li>
+          <li>A new version of a two-person HackUMass 2026 project</li>
+        </ul>
+        <a href="https://github.com/EduardoSDV/canvas-club-calendar" aria-label="View the code: Club Calendar for Canvas">View the code</a>
       </div>
       <div class="flex-shrink-0 ms-md-4">
         <span class="text-primary">2026</span>
@@ -183,7 +199,7 @@
         <h3 class="mb-1">Notify: Notes Web Application</h3>
         <div class="subheading mb-2">Python, Flask, SQLAlchemy, SQLite, JavaScript</div>
         <ul class="mb-2">
-          <li>Built in high school to organize notes for every class, with accounts where users create, view, and delete notes</li>
+          <li>Built in high school to organize notes for every class, with accounts where users write, edit, search, and delete notes</li>
           <li>Designed a relational database model linking users to their notes, with an ownership check before any deletion</li>
           <li>Separated authentication and notes modules with Flask Blueprints, and handled deletion through the Fetch API</li>
         </ul>
