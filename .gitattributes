@@ -1,0 +1,3 @@
+* text=auto eol=lf
+site.js -diff linguist-generated
+*.woff2 binary
