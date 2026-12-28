@@ -51,7 +51,7 @@
       <div class="text">
         <h2>Lottery scheduler for xv6</h2>
         <p>xv6 is a small operating system for teaching. It gave every process an equal turn. For my part of a three-person course project, I replaced that with a lottery, added a system call that sets a process’s tickets, and wrote the test that checks it.</p>
-        <p>The hard part was several processors at once. Between counting the tickets and finding the winner, a process can stop being ready, and then nobody holds the winning ticket. The scheduler notices and draws again.</p>
+        <p>With several processors there is a catch. Between counting the tickets and finding the winner, a process can stop being ready, and then nobody holds the winning ticket. The scheduler notices and draws again.</p>
         <p class="tech">C, RISC-V, QEMU. The course asks us to keep the code private, and I’m happy to talk it through.</p>
       </div>
       <figure>
